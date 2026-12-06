@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Status: pre-release (trial version).** First clinic trial: 7 December 2026.
+**Status: pre-release.** First use in the clinic: 7 December 2026.
 
 ## What it is
 
@@ -46,7 +46,7 @@ Do not put the app or its data in a folder synchronised with a cloud service (iC
 
 ## Licence
 
-The code is released under the MIT licence; see [LICENSE](LICENSE). The licence covers the code only. The JADAS was developed by Consolaro and colleagues (Istituto Giannina Gaslini, Genoa); the scores belong to their developers.
+The code is released under the MIT licence; see [LICENSE](LICENSE). The licence covers the code only. The JADAS was developed by Consolaro and colleagues (Istituto Giannina Gaslini, Genoa); the JADAS remains the work of its developers.
 
 ## Disclaimer
 
