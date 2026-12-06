@@ -60,7 +60,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar). Disk encryption (FileVault or BitLocker) is recommended. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip (in Hungarian).
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip (in Hungarian).
 
 ## Licence
 
