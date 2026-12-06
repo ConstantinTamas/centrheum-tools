@@ -46,7 +46,7 @@ The app opens in your browser at `http://127.0.0.1:8787`. After signing in, choo
 
 ## Updating to a new version
 
-1. In the old version, click **Mentés most** (Back up now).
+1. **Make a backup:** in the old version, click **Mentés most** (Back up now), then copy the backup file it creates (in the `mentesek/` folder inside the data folder) to another place, for example an external drive.
 2. Close the app (the console window).
 3. Unzip the new zip and replace the old `Centrheum-asztali` folder with it. Leave the data folder alone (Mac: `~/Library/Application Support/Centrheum-asztali/`, Windows: `%LOCALAPPDATA%\Centrheum-asztali\`).
 4. Start the new version. On first start, the database is updated.
