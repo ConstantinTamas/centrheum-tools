@@ -2,6 +2,8 @@
 
 **Version 1.1** (6 December 2026): JADAS and LoSCAT modules.
 
+The JADAS module is first used in the clinic on 7 December 2026. The LoSCAT module has been checked with fictitious data only and has not yet been used in the clinic.
+
 ## What it is
 
 A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains two modules:
