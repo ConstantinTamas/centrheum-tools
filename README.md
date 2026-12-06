@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Version 1.1** (6 December 2026): JADAS and LoSCAT modules.
+**Version 1.1.1** (6 December 2026): JADAS and LoSCAT modules.
 
 The JADAS module is first used in the clinic on 7 December 2026. The LoSCAT module has been checked with fictitious data only and has not yet been used in the clinic.
 
@@ -20,9 +20,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (172 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (173 kB)
 
-SHA-256: `fc30b90306b0ef290b17e932d0af433d85d7422263931791157ec28a0ee2c10b`
+SHA-256: `b9278d931f015c48a8907708f4fad2573f57a596e3f356bbc93b45b30962d703`
 
 After downloading, check that the command below prints this value:
 
@@ -44,11 +44,14 @@ Unzip the file into a local folder that is not synchronised with a cloud service
 
 The app opens in your browser at `http://127.0.0.1:8787`. After signing in, choose a module. Keep the console window open while you work.
 
-## Upgrading from v1
+## Updating to a new version
 
-1. Before upgrading, click **Mentés most** (Save now) in v1.
-2. Close the app, replace the `Centrheum-asztali` program folder with the new one and start the app. The data folder is separate and stays in place.
-3. On first start, the database is upgraded. After that, v1 can no longer open it: it stops without changing anything. To go back to v1, restore the backup made before the upgrade; data entered after the upgrade are not in it.
+1. In the old version, click **Mentés most** (Back up now).
+2. Close the app (the console window).
+3. Unzip the new zip and replace the old `Centrheum-asztali` folder with it. Leave the data folder alone (Mac: `~/Library/Application Support/Centrheum-asztali/`, Windows: `%LOCALAPPDATA%\Centrheum-asztali\`).
+4. Start the new version. On first start, the database is updated.
+
+After an update, an earlier version may not be able to open the database, so step 1 matters.
 
 ## Data
 
@@ -57,7 +60,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar). Disk encryption (FileVault or BitLocker) is recommended. At the end of each clinic session, click **Mentés most** (Save now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip (in Hungarian).
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar). Disk encryption (FileVault or BitLocker) is recommended. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip (in Hungarian).
 
 ## Licence
 
