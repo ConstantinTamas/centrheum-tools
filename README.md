@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Status: pre-release.** First use in the clinic: 7 December 2026.
+**Version 1** (6 December 2026). First use in the clinic: 7 December 2026.
 
 ## What it is
 
@@ -13,14 +13,16 @@ The web version, which stores no data, is available in English and Hungarian on 
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/download/v1-2026-12-06/Centrheum-asztali-v1.zip
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip
 
 SHA-256: `e1876a42f3c789a084725e23afffa69be482967cc274cdacc9e3a0f5cd9a690a`
 
 After downloading, check that the command below prints this value:
 
-- Mac (Terminal): `shasum -a 256 Centrheum-asztali-v1.zip`
-- Windows (Command Prompt): `certutil -hashfile Centrheum-asztali-v1.zip SHA256`
+- Mac (Terminal): `shasum -a 256 Centrheum-asztali.zip`
+- Windows (Command Prompt): `certutil -hashfile Centrheum-asztali.zip SHA256`
+
+Unzipped, it gives the `Centrheum-asztali` folder.
 
 ## Requirements
 
