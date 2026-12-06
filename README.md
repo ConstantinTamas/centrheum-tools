@@ -73,3 +73,7 @@ The app is a calculation aid; clinical decisions remain the physician’s respon
 ## Use of artificial intelligence
 
 The code was written by Codex (OpenAI) and reviewed by Claude (Anthropic). This description was written with the help of artificial intelligence.
+
+## Contact
+
+Questions or problems: open an issue at https://github.com/ConstantinTamas/centrheum-tools/issues (this page is public: please do not include patient data), or use the contact address on the Centrheum tools page: https://www.centrheum.com/healthcare-professionals/tools/
