@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Version 1.1.1** (6 December 2026): JADAS and LoSCAT modules.
+**Version 1.1.2** (7 December 2026): JADAS and LoSCAT modules.
 
 The JADAS module is first used in the clinic on 7 December 2026. The LoSCAT module has been checked with fictitious data only and has not yet been used in the clinic.
 
@@ -11,7 +11,7 @@ A local desktop app for paediatric rheumatology clinics that runs without an int
 - **JADAS:** a disease activity calculator for juvenile idiopathic arthritis (JIA): it gives the cJADAS-10, the JADAS-10 and the JADAS-71, and classifies the disease activity state by the 2021 ACR cutoffs.
 - **LoSCAT:** patient log and follow-up in localised scleroderma: it records the 18 × 6 regional scores and the physician global assessments (PGA), calculates the mLoSSI, the LoSDI and the activity state (LoSCAT scoring v1.5), and shows a timeline, a regional heat map, treatments and screening reminders.
 
-The app's interface is currently in Hungarian; the LoSCAT module also has an English language switch.
+The app's interface is in Hungarian and English.
 
 The web versions, which store no data, are available in English and Hungarian on Centrheum:
 
@@ -20,9 +20,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (173 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (193 kB)
 
-SHA-256: `b9278d931f015c48a8907708f4fad2573f57a596e3f356bbc93b45b30962d703`
+SHA-256: `fe6bd27ea112d1c61641a22ba77c1f65f3b46e95f63a5bfbf8280df547a7b0a7`
 
 After downloading, check that the command below prints this value:
 
@@ -42,7 +42,7 @@ Unzip the file into a local folder that is not synchronised with a cloud service
 - **Mac:** double-click `start-mac.command`. If macOS blocks it on first launch, go to System Settings → Privacy & Security and click “Open Anyway”. This is needed only once.
 - **Windows:** double-click `start-windows.bat`. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.
 
-The app opens in your browser at `http://127.0.0.1:8787`. After signing in, choose a module. Keep the console window open while you work.
+The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupied, it automatically uses the next free port up to 8796; the console window shows the address. After signing in, choose a module. Keep the console window open while you work.
 
 ## Updating to a new version
 
@@ -60,7 +60,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip (in Hungarian).
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip.
 
 ## Licence
 
