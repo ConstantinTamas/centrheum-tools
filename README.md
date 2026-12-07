@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Version 1.2** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
+**Version 1.2.1** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
 
 The JADAS tool is first used in the clinic on 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
 
@@ -21,9 +21,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (267 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (270 kB)
 
-SHA-256: `efb156a268763b29e5934486ad202d535ad8e6887d4043584dea24845d7d10a4`
+SHA-256: `0b916b7e30aa2a284f2d2158d4a9be51305a4bc4b9977a53f399556454ee25a6`
 
 After downloading, check that the command below prints this value:
 
