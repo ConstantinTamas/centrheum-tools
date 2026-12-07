@@ -1,28 +1,29 @@
 # Centrheum desktop app
 
-**Version 1.1.2** (7 December 2026): JADAS and LoSCAT modules.
+**Version 1.2** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
 
-The JADAS module is first used in the clinic on 7 December 2026. The LoSCAT module has been checked with fictitious data only and has not yet been used in the clinic.
+The JADAS tool is first used in the clinic on 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
 
 ## What it is
 
-A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains two modules:
+A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains three tools:
 
 - **JADAS:** a disease activity calculator for juvenile idiopathic arthritis (JIA): it gives the cJADAS-10, the JADAS-10 and the JADAS-71, and classifies the disease activity state by the 2021 ACR cutoffs.
 - **LoSCAT:** patient log and follow-up in localised scleroderma: it records the 18 × 6 regional scores and the physician global assessments (PGA), calculates the mLoSSI, the LoSDI and the activity state (LoSCAT scoring v1.5), and shows a timeline, a regional heat map, treatments and screening reminders.
+- **SLEDAI:** a disease activity calculator for childhood SLE: it gives the SLEDAI-2K and the clinical SLEDAI-2K (without serology), shows which criteria of the childhood treatment targets (cLLDAS, cCR and cCR-0) are met, compares each visit with the previous one and plots the SLEDAI-2K over time.
 
 The app's interface is in Hungarian and English.
 
 The web versions, which store no data, are available in English and Hungarian on Centrheum:
 
-- English: [JADAS calculator](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/), [User guide](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/user-guide/), [Background and reliability](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/background/); [LoSCAT](https://www.centrheum.com/healthcare-professionals/tools/loscat/)
-- Hungarian: [JADAS-kalkulátor](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/), [Használati útmutató](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/utmutato/), [Háttér és megbízhatóság](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/hatter/); [LoSCAT](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/loscat/)
+- English: [JADAS calculator](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/), [User guide](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/user-guide/), [Background and reliability](https://www.centrheum.com/healthcare-professionals/tools/jadas-calculator/background/); [LoSCAT](https://www.centrheum.com/healthcare-professionals/tools/loscat/); [SLEDAI calculator](https://www.centrheum.com/healthcare-professionals/tools/sledai-calculator/)
+- Hungarian: [JADAS-kalkulátor](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/), [Használati útmutató](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/utmutato/), [Háttér és megbízhatóság](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/jadas-kalkulator/hatter/); [LoSCAT](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/loscat/); [SLEDAI-kalkulátor](https://www.centrheum.com/hu/egeszsegugyi-szakemberek/eszkozok/sledai-kalkulator/)
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (193 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (267 kB)
 
-SHA-256: `fe6bd27ea112d1c61641a22ba77c1f65f3b46e95f63a5bfbf8280df547a7b0a7`
+SHA-256: `efb156a268763b29e5934486ad202d535ad8e6887d4043584dea24845d7d10a4`
 
 After downloading, check that the command below prints this value:
 
@@ -42,7 +43,7 @@ Unzip the file into a local folder that is not synchronised with a cloud service
 - **Mac:** double-click `start-mac.command`. If macOS blocks it on first launch, go to System Settings → Privacy & Security and click “Open Anyway”. This is needed only once.
 - **Windows:** double-click `start-windows.bat`. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.
 
-The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupied, it automatically uses the next free port up to 8796; the console window shows the address. After signing in, choose a module. Keep the console window open while you work.
+The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupied, it automatically uses the next free port up to 8796; the console window shows the address. After signing in, choose a tool. Keep the console window open while you work.
 
 ## Updating to a new version
 
@@ -60,11 +61,11 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` and `LoSCAT-README.md` inside the zip.
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
 
 ## Licence
 
-The code is released under the MIT licence; see [LICENSE](LICENSE). The licence covers the code only. The JADAS was developed by Consolaro and colleagues (Istituto Giannina Gaslini, Genoa); the JADAS remains the work of its developers. The LoSCAT was developed by Arkachaisri, Torok and colleagues (2009–2013); the Hungarian translation of its anchors is our own and has not been validated.
+The code is released under the MIT licence; see [LICENSE](LICENSE). The licence covers the code only. The JADAS was developed by Consolaro and colleagues (Istituto Giannina Gaslini, Genoa); the JADAS remains the work of its developers. The LoSCAT was developed by Arkachaisri, Torok and colleagues (2009–2013); the Hungarian translation of its anchors is our own and has not been validated. The SLEDAI-2K was published by Gladman and colleagues (2002); the childhood treatment targets (cLLDAS, cCR and cCR-0) were published by Smith and colleagues (2023 and 2024) and endorsed by PReS.
 
 ## Disclaimer
 
