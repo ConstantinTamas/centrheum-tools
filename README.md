@@ -63,6 +63,8 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 
 Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
 
+**Protecting the data:** the app’s password protects the app’s interface; it does not encrypt the database. Anyone with access to the computer and your user account can set a new password and open the data. The data are therefore protected by the computer’s own security: your user account password and disk encryption (FileVault on a Mac, BitLocker on Windows). Use the app on a secure computer approved for patient data.
+
 ## Licence
 
 The code is released under the MIT licence; see [LICENSE](LICENSE). The licence covers the code only. The JADAS was developed by Consolaro and colleagues (Istituto Giannina Gaslini, Genoa); the JADAS remains the work of its developers. The LoSCAT was developed by Arkachaisri, Torok and colleagues (2009–2013); the Hungarian translation of its anchors is our own and has not been validated. The SLEDAI-2K was published by Gladman and colleagues (2002); the childhood treatment targets (cLLDAS, cCR and cCR-0) were published by Smith and colleagues (2023 and 2024) and endorsed by PReS.
