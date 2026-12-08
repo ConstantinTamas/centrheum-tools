@@ -41,7 +41,7 @@ Python 3.9 or later from [python.org](https://www.python.org/downloads/). On Win
 Unzip the file into a local folder that is not synchronised with a cloud service and is not on a network drive, and keep the whole `Centrheum-asztali` folder together.
 
 - **Mac:** double-click `start-mac.command`. On first launch, macOS may say that it cannot verify “start-mac.command” and will not open it, because the app is not signed by Apple. Click **Done** (not “Move to Bin”), open **System Settings → Privacy & Security**, scroll down to the message about “start-mac.command”, click **Open Anyway** and confirm with your password or Touch ID. This is needed only once. Alternatively, start it from Terminal without this step: `python3 ~/Centrheum-asztali/centrheum_asztali.py` (if the folder is in your home folder).
-- **Windows:** double-click `start-windows.bat`. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.
+- **Windows:** extract the zip first (right-click → Extract All); do not start the app from inside the zip. Then double-click `start-windows.bat`. Because the app is not signed, Windows may show a security warning on first start: if “Windows protected your PC” appears, click **More info**, then **Run anyway**; if “The publisher could not be verified” appears, click **Run**. To avoid the warning, before extracting, right-click the zip → Properties → tick **Unblock** → OK.
 
 The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupied, it automatically uses the next free port up to 8796; the console window shows the address. After signing in, choose a tool. Keep the console window open while you work.
 
