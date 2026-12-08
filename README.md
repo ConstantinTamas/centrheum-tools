@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Version 1.2.1** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
+**Version 1.3** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
 
 The JADAS tool is first used in the clinic on 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
 
@@ -9,7 +9,7 @@ The JADAS tool is first used in the clinic on 7 December 2026. The LoSCAT tool h
 A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains three tools:
 
 - **JADAS:** a disease activity calculator for juvenile idiopathic arthritis (JIA): it gives the cJADAS-10, the JADAS-10 and the JADAS-71, and classifies the disease activity state by the 2021 ACR cutoffs.
-- **LoSCAT:** patient log and follow-up in localised scleroderma: it records the 18 × 6 regional scores and the physician global assessments (PGA), calculates the mLoSSI, the LoSDI and the activity state (LoSCAT scoring v1.5), and shows a timeline, a regional heat map, treatments and screening reminders.
+- **LoSCAT:** patient log and follow-up in localised scleroderma: it records the 18 × 6 regional scores and the physician global assessments (PGA), calculates the mLoSSI, the LoSDI and the activity state (LoSCAT scoring v1.5), optionally records lesion width and length region by region and flags measured growth beside N/E, and shows a timeline, a regional heat map, a lesion overview, treatments and screening reminders.
 - **SLEDAI:** a disease activity calculator for childhood SLE: it gives the SLEDAI-2K and the clinical SLEDAI-2K (without serology), shows which criteria of the childhood treatment targets (cLLDAS, cCR and cCR-0) are met, compares each visit with the previous one and plots the SLEDAI-2K over time.
 
 The app's interface is in Hungarian and English.
@@ -21,9 +21,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (270 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (288 kB)
 
-SHA-256: `0b916b7e30aa2a284f2d2158d4a9be51305a4bc4b9977a53f399556454ee25a6`
+SHA-256: `02f1fd7fd5dce2958079280755e64de351b6d93eca01dad8b52e5663b637d0fe`
 
 After downloading, check that the command below prints this value:
 
@@ -38,7 +38,7 @@ Python 3.9 or later from [python.org](https://www.python.org/downloads/). On Win
 
 ## Starting the app
 
-Unzip the file into a local folder that is not synchronised with a cloud service, and keep the whole `Centrheum-asztali` folder together.
+Unzip the file into a local folder that is not synchronised with a cloud service and is not on a network drive, and keep the whole `Centrheum-asztali` folder together.
 
 - **Mac:** double-click `start-mac.command`. If macOS blocks it on first launch, go to System Settings → Privacy & Security and click “Open Anyway”. This is needed only once.
 - **Windows:** double-click `start-windows.bat`. If “Windows protected your PC” appears, click “More info”, then “Run anyway”.
@@ -52,7 +52,7 @@ The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupi
 3. Unzip the new zip and replace the old `Centrheum-asztali` folder with it. Leave the data folder alone (Mac: `~/Library/Application Support/Centrheum-asztali/`, Windows: `%LOCALAPPDATA%\Centrheum-asztali\`).
 4. Start the new version. On first start, the database is updated.
 
-After an update, an earlier version may not be able to open the database, so step 1 matters.
+After an update, an earlier version may not be able to open the database, so step 1 matters. Version 1.3 updates the LoSCAT part of the database; version 1.2.1 and earlier then refuse to open it and leave it unchanged.
 
 ## Data
 
@@ -61,7 +61,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar): a synchronised SQLite database can be damaged. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
 
 ## Licence
 
