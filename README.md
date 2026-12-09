@@ -1,6 +1,6 @@
 # Centrheum desktop app
 
-**Version 1.3.1** (2026-12-09): JADAS, LoSCAT and SLEDAI tools.
+**Version 1.3.2** (2026-12-09): JADAS, LoSCAT and SLEDAI tools.
 
 The JADAS tool has been used in the clinic since 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
 
@@ -21,16 +21,16 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (782 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (788 kB)
 
-SHA-256: `bb378d9644fcd1099cd7c642878f1714e75de12af07d0ae0dc4c9a50f56f292b`
+SHA-256: `da17b4af9e2c47aea28c7b37538e5a20e8cae03fe39ca0e8f8036a33aaacafef`
 
 After downloading, check that the command below prints this value:
 
 - Mac (Terminal): `shasum -a 256 Centrheum-asztali.zip`
 - Windows (Command Prompt): `certutil -hashfile Centrheum-asztali.zip SHA256`
 
-Unzipped, it gives the `Centrheum-asztali` folder.
+The extracted `Centrheum-asztali` folder contains the **CentRheum Tools** Mac app, the short bilingual `README.txt` and the `Windows` program folder.
 
 ## Requirements
 
@@ -40,13 +40,15 @@ Python 3.9 or later is required. On Mac the app looks for Python from python.org
 
 Extract the zip to a local folder that is not synchronised with a cloud service or on a network drive.
 
-- **Mac:** drag **CentRheum Tools** from the extracted folder to **Applications**. Open it there, from Launchpad, or by searching for its name in Spotlight. To keep it in the Dock, drag it there from Applications. No Terminal window opens: the program runs in the background, without a Dock icon, and opens in your browser. On first start, macOS may decline to open the unsigned app. Click **Done**. In **System Settings → Privacy & Security**, find the message for **CentRheum Tools**, choose **Open Anyway** and confirm.
-- **Windows:** use **Extract All**, keep the extracted folder together and double-click `start-windows.bat`. With a suitable Python and `pyw` or `pythonw`, no console window stays open. Otherwise the console launcher runs. On first start, if Windows shows “Windows protected your PC”, choose **More info → Run anyway**. If it says the publisher could not be verified, click **Run**.
-- **Windows shortcuts:** after signing in, use **Settings → Add to the Start menu** or **Add a desktop shortcut** on the start page. The shortcut is named **CentRheum Tools**. After moving the program folder, click the button again. If it reports an error, the “Installation and start-up” section of the packaged README describes the manual steps.
+- **Mac:** drag **CentRheum Tools** from the extracted folder to **Applications**. Open it there, from Launchpad, or by searching for its name in Spotlight. To keep it in the Dock, drag it there from Applications. No Terminal window opens: the program runs in the background, without a Dock icon, and opens in your browser. After starting the app from Applications, you can move the extracted folder and the zip to the Trash. On first start, macOS may decline to open the unsigned app. Click **Done**. In **System Settings → Privacy & Security**, find the message for **CentRheum Tools**, choose **Open Anyway** and confirm.
+- **Windows:** use **Extract All**, open the `Windows` folder and double-click `start-windows.bat`. Keep the `Windows` folder. The launcher looks for a suitable Python with `pyw` or `pythonw` for windowless start-up. It falls back to the console launcher. On first start, if Windows shows “Windows protected your PC”, choose **More info → Run anyway**. If it says the publisher could not be verified, click **Run**.
+- **Windows shortcuts:** after signing in, use **Settings → Add to the Start menu** or **Add a desktop shortcut** on the start page. The shortcut is named **CentRheum Tools**. After moving the program folder, click the button again. If the button reports an error, right-click `start-windows.bat` in the `Windows` folder and choose **Send to → Desktop (create shortcut)**. Rename the shortcut **CentRheum Tools**. In **Properties → Change Icon**, select `centrheum-tools.ico` from the same folder.
+
+For this release, the Windows launcher files and shortcut paths were checked on macOS. The batch files were not run on a Windows computer.
 
 The browser opens at the actual local address, normally `http://127.0.0.1:8787`. If that port is in use, the program tries the next ports up to 8796. Starting again with the same data folder opens the running program.
 
-On first use, enter your initials (2–4 letters) on the start page. “Use without a password” is selected by default. To use a shared password, choose “Protect with a password” and enter at least 8 characters twice. You can turn the password on or off later in Settings on the start page. Turning it off requires the current password. Updating keeps your existing password. Then choose a tool.
+On first use, enter your initials (2–4 letters) on the start page. “Use without a password” is selected by default. To use a shared password, choose “Protect with a password” and enter at least 8 characters twice. You can turn the password on or off later in Settings on the start page. Turning it off requires the current password. Updating keeps your existing password. Then choose a tool. On Mac and Windows, a first-time setup tip explains which downloaded files you can remove and which to keep.
 
 ## Stopping
 
@@ -54,12 +56,19 @@ Save the visit you are working on. Click **Stop the program** on the start page 
 
 ## Updating to a new version
 
-1. In the old version click **Back up now**. Copy the backup from `mentesek/` in the data folder to another location as well.
-2. Choose **Stop the program** and close its browser tabs. If the old version has no stop button, close its console window.
-3. Extract the new zip. On Mac, replace **CentRheum Tools** in **Applications**. If you previously used `start-mac.command`, drag the new app to Applications and open it there. On Windows, replace the old program folder with the new one.
-4. Open the new version. It updates the database on first start. The default data folder is the same. If you use a custom data folder, start with the same `--data-dir` option.
+Save your visit in the old program, click **Back up now** and copy the backup to another location. Choose **Stop the program** and close its browser tabs. If your version has no stop button, close its console window.
 
-To return to v1.3, use that version with the pre-update backup restored to a separate data folder.
+**Mac:** extract the new zip and replace **CentRheum Tools** in **Applications**. If you previously used `start-mac.command`, drag the new app to Applications and open it there. The default data folder is the same. If you use `--data-dir`, keep using that path.
+
+**Windows, from v1.3.1 or earlier**
+
+1. Delete or rename the old **program folder**, for example `C:\Users\(your name)\Centrheum-asztali`. Leave your **data folder**, normally `AppData\Local\Centrheum-asztali` in your user folder, in place. If you keep a custom data folder inside the old program folder, leave both in place and extract the new zip elsewhere.
+2. Extract the new zip into a fresh folder. Open the `Windows` folder inside `Centrheum-asztali` and double-click `start-windows.bat`. Keep the `Windows` folder. If you use `--data-dir`, start with the same option and path as before.
+3. Delete your old Start menu and desktop shortcuts. They point to the old program location. On the new start page, use **Settings → Add to the Start menu** or **Add a desktop shortcut** to create replacements.
+
+If you extracted the new zip over the old folder, the `start-windows.bat` left beside the `Windows` folder still starts the old program. The new start page warns you if it finds the old program there. After cleanup the extracted folder should contain only **CentRheum Tools**, `README.txt` and `Windows`.
+
+Version 1.3.1 can reopen the database after 1.3.2 and read its patients and visits. To return to v1.3 or earlier, restore the backup made with that version before updating, in a separate data folder.
 
 ## Data
 
@@ -68,7 +77,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` in the `Windows` folder.
 
 **Protecting the data:** The password protects the app’s interface and does not encrypt the database; the data are protected by the computer’s sign-in and disk encryption (FileVault, BitLocker). Anyone with access to the computer and your user account can set a new password and open the data. Use the app on a secure computer approved for patient data.
 
