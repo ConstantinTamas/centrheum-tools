@@ -1,8 +1,8 @@
 # Centrheum desktop app
 
-**Version 1.3** (7 December 2026): JADAS, LoSCAT and SLEDAI tools.
+**Version 1.3.1** (2026-12-09): JADAS, LoSCAT and SLEDAI tools.
 
-The JADAS tool is first used in the clinic on 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
+The JADAS tool has been used in the clinic since 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
 
 ## What it is
 
@@ -21,9 +21,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (288 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (782 kB)
 
-SHA-256: `02f1fd7fd5dce2958079280755e64de351b6d93eca01dad8b52e5663b637d0fe`
+SHA-256: `bb378d9644fcd1099cd7c642878f1714e75de12af07d0ae0dc4c9a50f56f292b`
 
 After downloading, check that the command below prints this value:
 
@@ -34,25 +34,32 @@ Unzipped, it gives the `Centrheum-asztali` folder.
 
 ## Requirements
 
-Python 3.9 or later from [python.org](https://www.python.org/downloads/). On Windows, tick “Add python.exe to PATH” during installation. No external Python packages and no internet connection are needed.
+Python 3.9 or later is required. On Mac the app looks for Python from python.org or Homebrew, then for the system Python if the command line developer tools are installed. If no suitable Python is found, the dialog’s **python.org** button opens the download page. On Windows, tick **Add python.exe to PATH** in the python.org installer. No additional Python packages or internet connection are needed to run the app.
 
 ## Starting the app
 
-Unzip the file into a local folder that is not synchronised with a cloud service and is not on a network drive, and keep the whole `Centrheum-asztali` folder together.
+Extract the zip to a local folder that is not synchronised with a cloud service or on a network drive.
 
-- **Mac:** double-click `start-mac.command`. On first launch, macOS may say that it cannot verify “start-mac.command” and will not open it, because the app is not signed by Apple. Click **Done** (not “Move to Bin”), open **System Settings → Privacy & Security**, scroll down to the message about “start-mac.command”, click **Open Anyway** and confirm with your password or Touch ID. This is needed only once. Alternatively, start it from Terminal without this step: `python3 ~/Centrheum-asztali/centrheum_asztali.py` (if the folder is in your home folder).
-- **Windows:** extract the zip first (right-click → Extract All); do not start the app from inside the zip. Then double-click `start-windows.bat`. Because the app is not signed, Windows may show a security warning on first start: if “Windows protected your PC” appears, click **More info**, then **Run anyway**; if “The publisher could not be verified” appears, click **Run**. To avoid the warning, before extracting, right-click the zip → Properties → tick **Unblock** → OK.
+- **Mac:** drag **CentRheum Tools** from the extracted folder to **Applications**. Open it there, from Launchpad, or by searching for its name in Spotlight. To keep it in the Dock, drag it there from Applications. No Terminal window opens: the program runs in the background, without a Dock icon, and opens in your browser. On first start, macOS may decline to open the unsigned app. Click **Done**. In **System Settings → Privacy & Security**, find the message for **CentRheum Tools**, choose **Open Anyway** and confirm.
+- **Windows:** use **Extract All**, keep the extracted folder together and double-click `start-windows.bat`. With a suitable Python and `pyw` or `pythonw`, no console window stays open. Otherwise the console launcher runs. On first start, if Windows shows “Windows protected your PC”, choose **More info → Run anyway**. If it says the publisher could not be verified, click **Run**.
+- **Windows shortcuts:** after signing in, use **Settings → Add to the Start menu** or **Add a desktop shortcut** on the start page. The shortcut is named **CentRheum Tools**. After moving the program folder, click the button again. If it reports an error, the “Installation and start-up” section of the packaged README describes the manual steps.
 
-The app opens in your browser at `http://127.0.0.1:8787`. If port 8787 is occupied, it automatically uses the next free port up to 8796; the console window shows the address. After signing in, choose a tool. Keep the console window open while you work.
+The browser opens at the actual local address, normally `http://127.0.0.1:8787`. If that port is in use, the program tries the next ports up to 8796. Starting again with the same data folder opens the running program.
+
+On first use, enter your initials (2–4 letters) on the start page. “Use without a password” is selected by default. To use a shared password, choose “Protect with a password” and enter at least 8 characters twice. You can turn the password on or off later in Settings on the start page. Turning it off requires the current password. Updating keeps your existing password. Then choose a tool.
+
+## Stopping
+
+Save the visit you are working on. Click **Stop the program** on the start page or at the bottom of any tool page and confirm. With a console launcher you can also press Ctrl+C or close its window. After eight hours of inactivity the program stops automatically. If you leave a tab open, you can continue and save from it after restarting at the same address, provided your session is still valid.
 
 ## Updating to a new version
 
-1. **Make a backup:** in the old version, click **Mentés most** (Back up now), then copy the backup file it creates (in the `mentesek/` folder inside the data folder) to another place, for example an external drive.
-2. Close the app (the console window).
-3. Unzip the new zip and replace the old `Centrheum-asztali` folder with it. Leave the data folder alone (Mac: `~/Library/Application Support/Centrheum-asztali/`, Windows: `%LOCALAPPDATA%\Centrheum-asztali\`).
-4. Start the new version. On first start, the database is updated.
+1. In the old version click **Back up now**. Copy the backup from `mentesek/` in the data folder to another location as well.
+2. Choose **Stop the program** and close its browser tabs. If the old version has no stop button, close its console window.
+3. Extract the new zip. On Mac, replace **CentRheum Tools** in **Applications**. If you previously used `start-mac.command`, drag the new app to Applications and open it there. On Windows, replace the old program folder with the new one.
+4. Open the new version. It updates the database on first start. The default data folder is the same. If you use a custom data folder, start with the same `--data-dir` option.
 
-After an update, an earlier version may not be able to open the database, so step 1 matters. Version 1.3 updates the LoSCAT part of the database; version 1.2.1 and earlier then refuse to open it and leave it unchanged.
+To return to v1.3, use that version with the pre-update backup restored to a separate data folder.
 
 ## Data
 
@@ -63,7 +70,7 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud. The 
 
 Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` inside the zip.
 
-**Protecting the data:** the app’s password protects the app’s interface; it does not encrypt the database. Anyone with access to the computer and your user account can set a new password and open the data. The data are therefore protected by the computer’s own security: your user account password and disk encryption (FileVault on a Mac, BitLocker on Windows). Use the app on a secure computer approved for patient data.
+**Protecting the data:** The password protects the app’s interface and does not encrypt the database; the data are protected by the computer’s sign-in and disk encryption (FileVault, BitLocker). Anyone with access to the computer and your user account can set a new password and open the data. Use the app on a secure computer approved for patient data.
 
 ## Licence
 
