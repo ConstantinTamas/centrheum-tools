@@ -1,16 +1,17 @@
 # Centrheum desktop app
 
-**Version 1.3.5** (2026-12-15): JADAS, LoSCAT and SLEDAI tools.
+**Version 1.4.0** (2026-12-18): JADAS, LoSCAT, SLEDAI and HLH/MAS tools.
 
-The JADAS tool has been used in the clinic since 7 December 2026. The LoSCAT tool has been checked with fictitious data only and has not yet been used in the clinic. The SLEDAI tool has been checked with fictitious data only and has not yet been used in the clinic.
+The tools have been checked with fictitious data only and have not yet been used in the clinic.
 
 ## What it is
 
-A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains three tools:
+A local desktop app for paediatric rheumatology clinics that runs without an internet connection. It contains four tools:
 
 - **JADAS:** a disease activity calculator for juvenile idiopathic arthritis (JIA): it gives the cJADAS-10, the JADAS-10 and the JADAS-71, and classifies the disease activity state by the 2021 ACR cutoffs.
 - **LoSCAT:** patient log and follow-up in localised scleroderma: it records the 18 × 6 regional scores and the physician global assessments (PGA), calculates the mLoSSI, the LoSDI and the activity state (LoSCAT scoring v1.5), optionally records lesion width and length region by region and flags measured growth beside N/E, and shows a timeline, a regional heat map, a lesion overview, treatments and screening reminders.
 - **SLEDAI:** a disease activity calculator for childhood SLE: it gives the SLEDAI-2K and the clinical SLEDAI-2K (without serology), shows which criteria of the childhood treatment targets (cLLDAS, cCR and cCR-0) are met, compares each visit with the previous one and plots the SLEDAI-2K over time.
+- **HLH/MAS:** save several assessments on the same day, compare two or three results within one episode and export pseudonymized research data with hours since the first assessment in each episode.
 
 The app’s interface is in Hungarian and English.
 
@@ -21,9 +22,9 @@ The web versions, which store no data, are available in English and Hungarian on
 
 ## Download
 
-Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (800 kB)
+Direct link: https://github.com/ConstantinTamas/centrheum-tools/releases/latest/download/Centrheum-asztali.zip (995 kB)
 
-SHA-256: `87c2a1685b68b66aadae5920b287890811173fb8e2173e478eaeae6f07892409`
+SHA-256: `5a3f6b11c4e323afe422be7c308628a323908bb4027086e9da68972d083a07ee`
 
 After downloading, check that the command below prints this value:
 
@@ -44,7 +45,7 @@ Extract the zip to a local folder that is not synchronised with a cloud service 
 - **Windows:** use **Extract All**, open the `Windows` folder and double-click `start-windows.bat`. Keep the `Windows` folder. The launcher looks for a suitable Python with `pyw` or `pythonw` for windowless start-up. It falls back to the console launcher. On first start, if Windows shows “Windows protected your PC”, choose **More info → Run anyway**. If it says the publisher could not be verified, click **Run**.
 - **Windows shortcuts:** after signing in, use **Settings → Add to the Start menu** or **Add a desktop shortcut** on the start page. The shortcut is named **CentRheum Tools**. After moving the program folder, click the button again. If the button reports an error, right-click `start-windows.bat` in the `Windows` folder and choose **Send to → Desktop (create shortcut)**. Rename the shortcut **CentRheum Tools**. In **Properties → Change Icon**, select `centrheum-tools.ico` from the same folder.
 
-For v1.3.5, the Windows launchers were compared with v1.3.4 on macOS. A simulated shortcut check confirmed the same target, working folder and icon when updating in place. The batch files were not run on a Windows computer.
+For v1.4.0, the Windows launchers were compared with v1.3.5 on macOS. A simulated shortcut check confirmed the same target, working folder and icon when updating in place. The batch files were not run on a Windows computer.
 
 The browser opens at the actual local address, normally `http://127.0.0.1:8787`. If that port is in use, the program tries the next ports up to 8796. Starting again with the same data folder opens the running program.
 
@@ -62,7 +63,7 @@ Save your visit in the old program, click **Back up now** and copy the backup to
 
 **Mac:** extract the new zip and replace **CentRheum Tools** in **Applications**. If you previously used `start-mac.command`, drag the new app to Applications and open it there. The default data folder is the same. If you use `--data-dir`, keep using that path.
 
-**Windows, from v1.3.2, v1.3.3 or v1.3.4:** delete the old program folder, for example `C:\Users\(your name)\Centrheum-asztali`. Leave your data folder, normally `AppData\Local\Centrheum-asztali` in your user folder, in place. Extract the new zip to the same place, open the `Windows` folder inside `Centrheum-asztali` and double-click `start-windows.bat`. If the program folder is in the same place, your shortcuts still point to the same launcher and icon. If you move it, create new shortcuts under **Settings**. If you keep a custom data folder inside the old program folder, leave both in place and extract the new zip elsewhere.
+**Windows, from v1.3.2, v1.3.3, v1.3.4 or v1.3.5:** delete the old program folder, for example `C:\Users\(your name)\Centrheum-asztali`. Leave your data folder, normally `AppData\Local\Centrheum-asztali` in your user folder, in place. Extract the new zip to the same place, open the `Windows` folder inside `Centrheum-asztali` and double-click `start-windows.bat`. If the program folder is in the same place, your shortcuts still point to the same launcher and icon. If you move it, create new shortcuts under **Settings**. If you keep a custom data folder inside the old program folder, leave both in place and extract the new zip elsewhere.
 
 **Windows, from v1.3.1 or earlier**
 
@@ -72,7 +73,7 @@ Save your visit in the old program, click **Back up now** and copy the backup to
 
 If you extracted the new zip over a v1.3.1 or earlier program folder, the `start-windows.bat` left beside the `Windows` folder still starts the old program. The new start page warns you if it finds the old program there. After cleanup the extracted folder should contain only **CentRheum Tools**, `README.txt` and `Windows`.
 
-Version 1.3.2 and earlier cannot open a database once version 1.3.3 or later has opened it, because the SLEDAI data gained a new field; the refusal leaves all stored data and schema versions intact. Versions 1.3.3 and 1.3.4 can open a database that 1.3.5 has opened. To return to version 1.3.2 or earlier, restore the backup made with that version before updating, in a separate data folder.
+Version 1.3.2 and earlier cannot open a database once version 1.3.3 or later has opened it, because the SLEDAI data gained a new field; the refusal leaves all stored data and schema versions intact. Versions 1.3.3, 1.3.4 and 1.3.5 can open a database that 1.4.0 has opened. To return to version 1.3.2 or earlier, restore the backup made with that version before updating, in a separate data folder.
 
 ## Data
 
@@ -81,9 +82,9 @@ Data stay on your own computer (127.0.0.1); the app does not use the cloud and m
 - Mac: `~/Library/Application Support/Centrheum-asztali/`
 - Windows: `%LOCALAPPDATA%\Centrheum-asztali\`
 
-Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. At the end of each clinic session, click **Mentés most** (Back up now). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) and `LoSCAT-README.md` in the `Windows` folder.
+Do not put the app or its data in a folder synchronised with a cloud service (iCloud, OneDrive, Dropbox, Google Drive or similar) or on a network drive: the SQLite database can be damaged there. The app warns you if it detects such a location. The program makes a daily copy at start-up and on the first save of a new day while running, in mentesek/automatikus. The program makes a backup every day and keeps the last 14 daily backups. From time to time, also copy the backups to another place (for example an encrypted USB drive). Full details are in `README.md` (JADAS, SLEDAI and the shared parts) `LoSCAT-README.md` and `HLH-MAS-README.md` in the `Windows` folder.
 
-**Protecting the data:** The password protects the app’s interface and does not encrypt the database; the data are protected by the computer’s sign-in and disk encryption (FileVault, BitLocker). Anyone with access to the computer and your user account can set a new password and open the data. Use the app on a secure computer approved for patient data.
+**Protecting the data:** In passwordless mode the program opens only when started from its icon, so other users of the computer cannot reach it. The password protects the app’s interface and does not encrypt the database; the data are protected by the computer’s sign-in and disk encryption (FileVault, BitLocker). Anyone with access to the computer and your user account can set a new password and open the data. Use the app on a secure computer approved for patient data.
 
 ## Licence
 
